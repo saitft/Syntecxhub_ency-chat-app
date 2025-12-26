@@ -1,0 +1,15 @@
+2025-12-26 14:31:17,575 - messages - INFO - Sender: Alice | Recipient: SERVER | Type: SENT
+2025-12-26 14:31:17,578 - messages - INFO - Sender: Alice | Recipient: ALL | Type: MESSAGE
+2025-12-26 14:31:37,566 - messages - INFO - Sender: Alice | Recipient: SERVER | Type: SENT
+2025-12-26 14:31:37,567 - messages - INFO - Sender: Alice | Recipient: ALL | Type: MESSAGE
+2025-12-26 14:31:38,600 - messages - INFO - Sender: Bob | Recipient: ALL | Type: MESSAGE
+2025-12-26 14:31:38,600 - messages - INFO - Sender: Bob | Recipient: SERVER | Type: SENT
+2025-12-26 14:31:53,040 - messages - INFO - Sender: TestUser | Recipient: ALL | Type: MESSAGE
+2025-12-26 14:34:41,438 - messages - INFO - Sender: Alice | Recipient: SERVER | Type: SENT
+2025-12-26 14:34:41,440 - messages - INFO - Sender: Alice | Recipient: ALL | Type: MESSAGE
+2025-12-26 14:35:10,285 - messages - INFO - Sender: Bob | Recipient: SERVER | Type: SENT
+2025-12-26 14:35:10,285 - messages - INFO - Sender: Bob | Recipient: ALL | Type: MESSAGE
+2025-12-26 14:35:10,288 - messages - INFO - Sender: Alice | Recipient: SELF | Type: RECEIVED
+2025-12-26 14:36:08,033 - messages - INFO - Sender: Alice | Recipient: SERVER | Type: SENT
+2025-12-26 14:36:08,033 - messages - INFO - Sender: Alice | Recipient: ALL | Type: MESSAGE
+2025-12-26 14:36:08,034 - messages - INFO - Sender: Bob | Recipient: SELF | Type: RECEIVED

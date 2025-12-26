@@ -1,0 +1,20 @@
+2025-12-26 14:26:45,202 - server - INFO - Initializing server at localhost:5000
+2025-12-26 14:26:45,206 - server - INFO - Server started. Listening on localhost:5000
+2025-12-26 14:31:10,758 - server - INFO - Initializing server at localhost:5000
+2025-12-26 14:31:10,764 - server - ERROR - Server error: [Errno 48] Address already in use
+2025-12-26 14:31:10,764 - server - INFO - Server shutting down...
+2025-12-26 14:31:10,764 - server - INFO - Server stopped
+2025-12-26 14:31:34,977 - server - INFO - Initializing server at localhost:5000
+2025-12-26 14:31:34,983 - server - ERROR - Server error: [Errno 48] Address already in use
+2025-12-26 14:31:34,983 - server - INFO - Server shutting down...
+2025-12-26 14:31:34,983 - server - INFO - Server stopped
+2025-12-26 14:31:50,924 - server - INFO - Initializing server at localhost:5000
+2025-12-26 14:31:50,932 - server - ERROR - Server error: [Errno 48] Address already in use
+2025-12-26 14:31:50,932 - server - INFO - Server shutting down...
+2025-12-26 14:31:50,933 - server - INFO - Server stopped
+2025-12-26 14:33:35,153 - server - INFO - Initializing server at localhost:5000
+2025-12-26 14:33:35,159 - server - INFO - Server started. Listening on localhost:5000
+2025-12-26 14:33:36,159 - server - INFO - Server shutting down...
+2025-12-26 14:33:36,160 - server - INFO - Server stopped
+2025-12-26 14:34:08,586 - server - INFO - Initializing server at localhost:5000
+2025-12-26 14:34:08,592 - server - INFO - Server started. Listening on localhost:5000

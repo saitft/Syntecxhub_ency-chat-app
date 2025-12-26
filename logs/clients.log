@@ -1,0 +1,50 @@
+2025-12-26 14:28:15,721 - clients - INFO - Initializing client: Alice
+2025-12-26 14:28:15,739 - clients - INFO - Client Alice connected to localhost:5000
+2025-12-26 14:28:15,741 - clients - INFO - Connection attempt from ('127.0.0.1', 50421) (Client ID: 1)
+2025-12-26 14:28:15,743 - clients - INFO - Client 1 (Alice) connected from ('127.0.0.1', 50421)
+2025-12-26 14:30:44,811 - clients - INFO - Client Alice disconnected
+2025-12-26 14:30:44,814 - clients - INFO - Client 1 (Alice) disconnected
+2025-12-26 14:31:17,558 - clients - INFO - Initializing client: Alice
+2025-12-26 14:31:17,562 - clients - INFO - Connection attempt from ('127.0.0.1', 50470) (Client ID: 2)
+2025-12-26 14:31:17,562 - clients - INFO - Client Alice connected to localhost:5000
+2025-12-26 14:31:17,567 - clients - INFO - Client 2 (Alice) connected from ('127.0.0.1', 50470)
+2025-12-26 14:31:17,576 - clients - ERROR - Decryption error: Data must be padded to 16 byte boundary in CBC mode
+2025-12-26 14:31:17,579 - clients - ERROR - Receive error: [Errno 9] Bad file descriptor
+2025-12-26 14:31:17,582 - clients - INFO - Client 2 (Alice) disconnected
+2025-12-26 14:31:17,583 - clients - INFO - Client Alice disconnected
+2025-12-26 14:31:36,756 - clients - INFO - Initializing client: Alice
+2025-12-26 14:31:36,760 - clients - INFO - Client Alice connected to localhost:5000
+2025-12-26 14:31:36,760 - clients - INFO - Connection attempt from ('127.0.0.1', 50476) (Client ID: 3)
+2025-12-26 14:31:36,761 - clients - INFO - Client 3 (Alice) connected from ('127.0.0.1', 50476)
+2025-12-26 14:31:36,764 - clients - ERROR - Decryption error: Data must be padded to 16 byte boundary in CBC mode
+2025-12-26 14:31:37,567 - clients - ERROR - Receive error: [Errno 9] Bad file descriptor
+2025-12-26 14:31:37,567 - clients - INFO - Client Alice disconnected
+2025-12-26 14:31:37,567 - clients - INFO - Client 3 (Alice) disconnected
+2025-12-26 14:31:37,795 - clients - INFO - Initializing client: Bob
+2025-12-26 14:31:37,798 - clients - INFO - Connection attempt from ('127.0.0.1', 50477) (Client ID: 4)
+2025-12-26 14:31:37,798 - clients - INFO - Client Bob connected to localhost:5000
+2025-12-26 14:31:37,798 - clients - INFO - Client 4 (Bob) connected from ('127.0.0.1', 50477)
+2025-12-26 14:31:37,800 - clients - ERROR - Decryption error: Data must be padded to 16 byte boundary in CBC mode
+2025-12-26 14:31:38,604 - clients - ERROR - Receive error: [Errno 9] Bad file descriptor
+2025-12-26 14:31:38,605 - clients - INFO - Client 4 (Bob) disconnected
+2025-12-26 14:31:38,605 - clients - INFO - Client Bob disconnected
+2025-12-26 14:31:53,037 - clients - INFO - Connection attempt from ('127.0.0.1', 50483) (Client ID: 5)
+2025-12-26 14:31:53,038 - clients - INFO - Client 5 (TestUser) connected from ('127.0.0.1', 50483)
+2025-12-26 14:31:53,188 - clients - INFO - Client 5 (TestUser) disconnected
+2025-12-26 14:33:36,158 - clients - INFO - Connection attempt from ('127.0.0.1', 50500) (Client ID: 1)
+2025-12-26 14:34:34,279 - clients - INFO - Initializing client: Alice
+2025-12-26 14:34:34,354 - clients - INFO - Client Alice connected to localhost:5000
+2025-12-26 14:34:34,354 - clients - INFO - Connection attempt from ('127.0.0.1', 50508) (Client ID: 1)
+2025-12-26 14:34:34,357 - clients - INFO - Client 1 (Alice) connected from ('127.0.0.1', 50508)
+2025-12-26 14:34:34,367 - clients - ERROR - Decryption error: Data must be padded to 16 byte boundary in CBC mode
+2025-12-26 14:35:07,213 - clients - INFO - Initializing client: Bob
+2025-12-26 14:35:07,235 - clients - INFO - Client Bob connected to localhost:5000
+2025-12-26 14:35:07,235 - clients - INFO - Connection attempt from ('127.0.0.1', 50515) (Client ID: 2)
+2025-12-26 14:35:07,237 - clients - INFO - Client 2 (Bob) connected from ('127.0.0.1', 50515)
+2025-12-26 14:35:07,238 - clients - ERROR - Decryption error: Data must be padded to 16 byte boundary in CBC mode
+2025-12-26 14:35:07,242 - clients - ERROR - Decryption error: Data must be padded to 16 byte boundary in CBC mode
+2025-12-26 14:40:10,297 - clients - WARNING - Client 2 (Bob) timeout
+2025-12-26 14:40:10,299 - clients - INFO - Client 2 (Bob) disconnected
+2025-12-26 14:40:10,300 - clients - ERROR - Decryption error: Data must be padded to 16 byte boundary in CBC mode
+2025-12-26 14:41:08,044 - clients - WARNING - Client 1 (Alice) timeout
+2025-12-26 14:41:08,045 - clients - INFO - Client 1 (Alice) disconnected
